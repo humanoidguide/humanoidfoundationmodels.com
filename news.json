@@ -3,17 +3,6 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
-      "iso": "2026-11-25",
-      "chip": "VLA",
-      "title": "SenseTime's RoboRSI-27B picks between a VLA and its own code",
-      "summary": "SenseTime has fully released SenseNova-RoboRSI-27B, an embodied model that decides per step whether to call a VLA skill or write Code-as-Policy targets, trained through several rounds of recursive self-improvement with a GPT-6-Astra teacher. It scores 34.7 on RoboDojo against 27.6 for GPT-6-Astra and, according to SenseTime, stacked blocks in 9 of 10 real-robot trials using simulation-trained weights with no real-robot training data.",
-      "source": "SenseTime",
-      "date": "25 Nov 2026",
-      "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
-      "image": "https://oss.sensetime.com/strapi/uploads/external_54f4ccb54142aa301cbcda1f_001_word_image_1_e2d76cba56.png",
-      "credit": "Image © SenseTime"
-    },
-    {
       "iso": "2026-11-26",
       "chip": "VLA",
       "title": "Zoomlion shares one robot brain between diggers and humanoids",
@@ -23,6 +12,17 @@
       "url": "https://www.prnewswire.com/news-releases/zoomlion-launches-industrys-first-ai-excavation-robot-powered-by-embodied-intelligence-at-bauma-china-2026-302950993.html",
       "image": "https://mmx.prnewswire.com/media/MS2043264/20261125215624EST_image_1.jpg?id=OA3101558&p=medium",
       "credit": "Image © Zoomlion"
+    },
+    {
+      "iso": "2026-11-25",
+      "chip": "VLA",
+      "title": "SenseTime's RoboRSI-27B picks between a VLA and its own code",
+      "summary": "SenseTime has fully released SenseNova-RoboRSI-27B, an embodied model that decides per step whether to call a VLA skill or write Code-as-Policy targets, trained through several rounds of recursive self-improvement with a GPT-6-Astra teacher. It scores 34.7 on RoboDojo against 27.6 for GPT-6-Astra and, according to SenseTime, stacked blocks in 9 of 10 real-robot trials using simulation-trained weights with no real-robot training data.",
+      "source": "SenseTime",
+      "date": "25 Nov 2026",
+      "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
+      "image": "https://oss.sensetime.com/strapi/uploads/external_54f4ccb54142aa301cbcda1f_001_word_image_1_e2d76cba56.png",
+      "credit": "Image © SenseTime"
     },
     {
       "iso": "2026-11-25",
