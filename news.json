@@ -39,7 +39,7 @@
       "iso": "2026-11-25",
       "chip": "VLA",
       "title": "SenseTime's RoboRSI-27B picks between a VLA and its own code",
-      "summary": "SenseTime has fully released SenseNova-RoboRSI-27B, an embodied model that decides per step whether to call a VLA skill or write Code-as-Policy targets, trained through several rounds of recursive self-improvement with a GPT-6-Astra teacher. It scores 34.7 on RoboDojo against 27.6 for GPT-6-Astra and, according to SenseTime, stacked blocks in 9 of 10 real-robot trials using simulation-trained weights with no real-robot training data.",
+      "summary": "SenseTime has fully released SenseNova-RoboRSI-27B, an embodied model that decides per step whether to call a VLA skill or write Code-as-Policy targets, trained through several rounds of recursive self-improvement with a GPT-6-Astra teacher. It averages 34.7 on RoboDojo, above the score the RoboDojo team recorded for GPT-6-Astra, and, according to SenseTime, stacked blocks in 9 of 10 real-robot trials using simulation-trained weights with no real-robot training data.",
       "source": "SenseTime",
       "date": "25 Nov 2026",
       "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
