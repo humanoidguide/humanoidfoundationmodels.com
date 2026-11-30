@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-11-29",
+      "chip": "VLA",
+      "title": "EngineAI shows two humanoid brains and promises open weights",
+      "summary": "At its first developer conference in Shenzhen, EngineAI unveiled Awaken-HI, a VLA for humanoid loco-manipulation pre-trained on 50,000 hours of human whole-body motion that reached 90% success on unseen instruction combinations, and EngineAI-BFM, a behavior foundation model it says walks stably under payloads above 35 kg, according to the company. EngineAI plans to open-source the BFM weights and its RSI motion agent but gave no release date.",
+      "source": "EngineAI (PR Newswire)",
+      "date": "29 Nov 2026",
+      "url": "https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html",
+      "image": "https://mmx.prnewswire.com/media/MS2044115/%E4%BC%97%E6%93%8E%E5%9B%BE%E7%89%871.jpg?id=OA3104179",
+      "credit": "Image © EngineAI"
+    },
+    {
       "iso": "2026-11-26",
       "chip": "VLA",
       "title": "Zoomlion shares one robot brain between diggers and humanoids",
