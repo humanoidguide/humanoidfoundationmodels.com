@@ -17,7 +17,7 @@
       "iso": "2026-11-30",
       "chip": "World Models",
       "title": "Embo's first brain, Cortex, packs 35B parameters",
-      "summary": "A week after its $110M seed, Embo unveiled Cortex, a single 35-billion-parameter transformer pretrained on internet video and post-trained on its own humanoid fleet, which Embo calls the largest humanoid brain to date. It runs in the cloud at 30 Hz with a local controller handling balance and covers 40+ household skills in Embo's own test environment, according to the company; no availability was announced.",
+      "summary": "A week after its $110M seed, Embo unveiled Cortex, a single 35-billion-parameter transformer pretrained on internet video and post-trained on its own humanoid fleet, which Embo calls the largest humanoid brain to date. It runs in the cloud at 30 Hz, feeding poses to a separate controller that keeps the robot balanced, and performs 40+ foundational skills such as working cabinets, a dishwasher and a fridge in Embo's own test environment, according to the company; no availability was announced.",
       "source": "Embo",
       "date": "30 Nov 2026",
       "url": "https://embo.com/cortex",
