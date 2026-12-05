@@ -3,6 +3,39 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-03",
+      "chip": "Simulation",
+      "title": "Flexion's FUSE turns one demo into a sim-trained skill",
+      "summary": "Flexion has shipped Reflect v1.5, the first version of its robot brain built on FUSE, a pipeline that captures a human demonstration and trains the skill with reinforcement learning in simulation – roughly 300 robot-years of practice a day, according to the company. Eight FUSE skills scored 98% over 800 real-robot trials, and a Unitree H2 was walking under six hours after first contact.",
+      "source": "Flexion",
+      "date": "3 Dec 2026",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+      "art": "yellow",
+      "artTitle": "Skills from simulation"
+    },
+    {
+      "iso": "2026-12-03",
+      "chip": "Research",
+      "title": "General Robotics teaches a G1 where it's safe to step",
+      "summary": "General Robotics and NUS's MarmotLab learned a foothold-stability model from millions of simulated foot drops, letting SOLE penalise a risky step the moment it lands instead of waiting for the fall. The method trains twice as fast and is more robust than AME-2 and Watch-Your-Step, according to the company, and its Unitree G1 stepped onto moving escalators it never saw in training.",
+      "source": "General Robotics",
+      "date": "3 Dec 2026",
+      "url": "https://www.generalrobotics.company/post/sole-searching-teaching-a-humanoid-where-its-safe-to-step",
+      "image": "https://cdn.prod.website-files.com/6aa0328c48614f5ed0e1f12d/6b11a2bcd8c76d153a90bbdf_Picture1.png",
+      "credit": "Image © General Robotics"
+    },
+    {
+      "iso": "2026-12-02",
+      "chip": "Open Source",
+      "title": "Fauna open-sources how it taught Sprout to walk",
+      "summary": "Fauna Robotics, now part of Amazon, has released Fauna Lab: its reinforcement-learning recipe, Isaac Lab 3.0 simulation environments, example policies and Sprout robot models, under Apache 2.0 and CC BY 4.0. Beyond a standard walk, it includes a 'compliant walk' task that keeps the robot balanced while its arms and waist are moved, so it can yield to people, according to the company.",
+      "source": "Fauna Robotics",
+      "date": "2 Dec 2026",
+      "url": "https://faunarobotics.com/news/introducing-fauna-lab",
+      "image": "https://cdn.prod.website-files.com/693933367980a29f6ff36b6d/69775f291f66f1bbf54f4ab1_demo-poster.webp",
+      "credit": "Image © Fauna Robotics"
+    },
+    {
       "iso": "2026-12-01",
       "chip": "Agents",
       "title": "NVIDIA puts a reasoning agent in charge of GR00T 2",
