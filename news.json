@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-02",
+      "chip": "Foundation Model",
+      "title": "Serve trains a sidewalk brain on 2,000 delivery robots",
+      "summary": "Serve Robotics has introduced a Shared-Space Foundation Model for robots that move among pedestrians, built on millions of real-world experiences logged by its 2,000-plus delivery robots across more than 150 US neighbourhoods, according to the company. Serve says the model reads people's intent, groups a walker and dog as one entity, anticipates hazards such as opening car doors, and obeys caution tape and worker gestures; its launch post gives no performance metrics.",
+      "source": "Serve Robotics",
+      "date": "2 Dec 2026",
+      "url": "https://serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html",
+      "image": "https://cdn.sanity.io/images/dh33lj7y/production/360b7abcc6fbf28d59d02a3f0a814a3a8afab074-6720x4480.jpg?rect=0,350,6720,3780&w=2048&h=1152&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "credit": "Image © Serve Robotics"
+    },
+    {
+      "iso": "2026-12-02",
       "chip": "Open Source",
       "title": "Fauna open-sources how it taught Sprout to walk",
       "summary": "Fauna Robotics, now part of Amazon, has released Fauna Lab: its reinforcement-learning recipe, Isaac Lab 3.0 simulation environments, example policies and Sprout robot models, under Apache 2.0 and CC BY 4.0. Beyond a standard walk, it includes a 'compliant walk' task that keeps the robot balanced while its arms and waist are moved, so it can yield to people, according to the company.",
