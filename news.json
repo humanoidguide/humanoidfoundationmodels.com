@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-04",
+      "chip": "Foundation Model",
+      "title": "Amazon's FAR-1 bets on one 62B model for robot perception",
+      "summary": "Amazon's Frontier AI & Robotics lab has published FAR-1, a 62B-parameter any-to-any model built around a 60B mixture-of-experts core that reads and outputs text, images, depth maps, segmentation masks and robot actions in a single network. According to Amazon, it beats specialists such as SAM 3 and Depth Anything 3 on perception and outscores the VLM backbones of popular robot policies on embodied reasoning – the technical report positions it as a base model, with robot skills built on top left to future work.",
+      "source": "Amazon FAR (technical report)",
+      "date": "4 Dec 2026",
+      "url": "https://far.amazon/FAR_1_tech_report.pdf",
+      "art": "dark",
+      "artTitle": "One model, many senses"
+    },
+    {
       "iso": "2026-12-03",
       "chip": "Open Source",
       "title": "Tencent open-sources Apexio, an always-on robot brain",
