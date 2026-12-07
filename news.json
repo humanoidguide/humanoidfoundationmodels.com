@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-03",
+      "chip": "Open Source",
+      "title": "Tencent open-sources Apexio, an always-on robot brain",
+      "summary": "Tencent Robotics X and the Tencent Hy team have released Hy-Embodied-Apexio-1.0, which pairs a continuously running perception-action-prediction core with a separate cognition model, according to Tencent. The core comes in three sizes from 0.47B to 3.26B parameters at 7.8–28.1 ms per action under Apache 2.0, though its DINOv3 vision encoder also brings Meta's licence terms along.",
+      "source": "Tencent (Hugging Face)",
+      "date": "3 Dec 2026",
+      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5",
+      "image": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5/resolve/main/assets/architecture.png",
+      "credit": "Image © Tencent"
+    },
+    {
+      "iso": "2026-12-03",
       "chip": "Simulation",
       "title": "Flexion's FUSE turns one demo into a sim-trained skill",
       "summary": "Flexion has shipped Reflect v1.5, the first version of its robot brain built on FUSE, a pipeline that captures a human demonstration and trains the skill with reinforcement learning in simulation – roughly 300 robot-years of practice a day, according to the company. Eight FUSE skills scored 98% over 800 real-robot trials, and a Unitree H2 was walking under six hours after first contact.",
