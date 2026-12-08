@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-04",
+      "chip": "Edge AI",
+      "title": "Multiverse squeezes π0.5 onto an 8GB Jetson",
+      "summary": "Multiverse Computing has compressed Physical Intelligence's open π0.5 VLA into Ash, two ~1.5B-parameter models about 60% smaller than the original that run at roughly 220–230 ms per decision on an 8GB Jetson Orin Nano Super, where the original did not fit. Multiverse says Ash also beats π0.5 on its own simulated benchmark runs, but it has not yet tested on a physical robot.",
+      "source": "Multiverse Computing (Hugging Face)",
+      "date": "4 Dec 2026",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/fBxGMzdaAc7YKHa2080Kd.png",
+      "credit": "Image © Multiverse Computing"
+    },
+    {
+      "iso": "2026-12-04",
       "chip": "Foundation Model",
       "title": "Amazon's FAR-1 bets on one 62B model for robot perception",
       "summary": "Amazon's Frontier AI & Robotics lab has published FAR-1, a 62B-parameter any-to-any model built around a 60B mixture-of-experts core that reads and outputs text, images, depth maps, segmentation masks and robot actions in a single network. According to Amazon, it beats specialists such as SAM 3 and Depth Anything 3 on perception and outscores the VLM backbones of popular robot policies on embodied reasoning – the technical report positions it as a base model, with robot skills built on top left to future work.",
