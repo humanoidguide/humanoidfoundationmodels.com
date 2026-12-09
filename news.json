@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-07",
+      "chip": "Simulation",
+      "title": "AMD buys robot simulator Robotec.ai",
+      "summary": "AMD has acquired Warsaw-based Robotec.ai, whose simulation stack covers digital twins, physics-based simulation and hardware-in-the-loop testing; terms were not disclosed. AMD says the deal will let robotics teams test in simulation how their software runs across AMD hardware before they commit to a design.",
+      "source": "AMD Newsroom",
+      "date": "7 Dec 2026",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "image": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
+      "credit": "Image © AMD"
+    },
+    {
+      "iso": "2026-12-07",
       "chip": "Open Source",
       "title": "Spirit AI's v1.8 learns more from ten times less data",
       "summary": "Beijing-based Spirit AI has open-sourced Spirit v1.8, its embodied foundation model, with code on GitHub and weights for its Moz1 robot and a Franka arm on Hugging Face. According to the company, v1.8 beats its predecessor's action-prediction error with 500 hours of pretraining data instead of 5,000, and reaches a 40.4% zero-shot success rate across 66 unseen task scenarios on Moz1.",
