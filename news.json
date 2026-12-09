@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-08",
+      "chip": "Training Data",
+      "title": "Mecka hits $1.4B selling human video to robot labs",
+      "summary": "Robot-data startup Mecka has raised a $126M Series C led by Lightspeed at a $1.4B valuation, two months after its $60M Series B, according to TechCrunch and the company. Mecka records people doing physical tasks from a first-person view and sells the footage to AI labs training humanoid and industrial robot models, and says it has passed $100M in annualised revenue.",
+      "source": "TechCrunch",
+      "date": "8 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "art": "yellow",
+      "artTitle": "Data at $1.4B"
+    },
+    {
+      "iso": "2026-12-08",
+      "chip": "Simulation",
+      "title": "1HMX swaps photorealism for biomechanics in humanoid training data",
+      "summary": "1HMX has put Nexus into private beta, a tool that builds body-accurate digital humans from a few measurements and turns small sets of human demonstrations into large multimodal datasets covering vision, motion, contact forces and muscle activity. According to 1HMX, its avatars match a person's body to within about 5%, though the company pitches Nexus as one stage of a training pipeline rather than a substitute for real-world data.",
+      "source": "The Robot Report",
+      "date": "8 Dec 2026",
+      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "art": "dark",
+      "artTitle": "Bodies over pixels"
+    },
+    {
       "iso": "2026-12-07",
       "chip": "Simulation",
       "title": "AMD buys robot simulator Robotec.ai",
