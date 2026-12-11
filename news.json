@@ -3,17 +3,6 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
-      "iso": "2026-12-09",
-      "chip": "Training Data",
-      "title": "LatentWorlds raises $31M to be the data layer for robot brains",
-      "summary": "Delft- and Zurich-based LatentWorlds closed a $31M seed round led by Northzone, according to the company, to build infrastructure that takes physical-AI teams from data collection through dataset creation, training and evaluation. The company says its own data format speeds up access and cuts storage, and plans a San Francisco office in 2027.",
-      "source": "LatentWorlds (Business Wire)",
-      "date": "9 Dec 2026",
-      "url": "https://via.tt.se/pressmeddelande/4683223/latentworlds-raises-dollar31m-seed-to-build-the-modern-data-infrastructure-stack-for-physical-ai?publisherId=259167",
-      "art": "dark",
-      "artTitle": "Data before models"
-    },
-    {
       "iso": "2026-12-10",
       "chip": "Acquisition",
       "title": "Black Forest Labs buys mimic to put FLUX into robots",
@@ -23,6 +12,17 @@
       "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
       "art": "green",
       "artTitle": "FLUX gets hands"
+    },
+    {
+      "iso": "2026-12-09",
+      "chip": "Training Data",
+      "title": "LatentWorlds raises $31M to be the data layer for robot brains",
+      "summary": "Delft- and Zurich-based LatentWorlds closed a $31M seed round led by Northzone, according to the company, to build infrastructure that takes physical-AI teams from data collection through dataset creation, training and evaluation. The company says its own data format speeds up access and cuts storage, and plans a San Francisco office in 2027.",
+      "source": "LatentWorlds (Business Wire)",
+      "date": "9 Dec 2026",
+      "url": "https://via.tt.se/pressmeddelande/4683223/latentworlds-raises-dollar31m-seed-to-build-the-modern-data-infrastructure-stack-for-physical-ai?publisherId=259167",
+      "art": "dark",
+      "artTitle": "Data before models"
     },
     {
       "iso": "2026-12-09",
