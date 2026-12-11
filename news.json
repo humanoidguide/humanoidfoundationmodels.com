@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-10",
+      "chip": "Acquisition",
+      "title": "Black Forest Labs buys mimic to put FLUX into robots",
+      "summary": "FLUX maker Black Forest Labs has acquired Zurich's mimic robotics, folding its 60-plus staff into a new Black Forest Labs Robotics division built around robotics foundation models. The unit will sell complete robot systems to manufacturers and offer its FLUX world-action models through open weights, an API and closed enterprise versions, according to The Robot Report.",
+      "source": "The Robot Report",
+      "date": "10 Dec 2026",
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "art": "green",
+      "artTitle": "FLUX gets hands"
+    },
+    {
       "iso": "2026-12-09",
       "chip": "Funding",
       "title": "World Mechanics raises $30M to look inside robot brains",
