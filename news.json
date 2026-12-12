@@ -15,6 +15,17 @@
     },
     {
       "iso": "2026-12-09",
+      "chip": "World Models",
+      "title": "ACE Robotics open-sources Kairos 3.2, a 14B world-action model",
+      "summary": "ACE Robotics has released Kairos 3.2 with open code and weights, a world-action model pretrained on 200,000 hours of egocentric human video that can pick up a new task from a single demo video plus a text instruction. On a Unitree G1, few-shot success across ten tasks rose from 46.4% to 75.0% as pretraining grew from 50,000 to 200,000 hours, and 76.4% of episodes ran fully on-device, according to the company.",
+      "source": "ACE Robotics",
+      "date": "9 Dec 2026",
+      "url": "https://kairos-agi.github.io/kairos32_website/",
+      "art": "yellow",
+      "artTitle": "Learning from humans"
+    },
+    {
+      "iso": "2026-12-09",
       "chip": "Training Data",
       "title": "LatentWorlds raises $31M to be the data layer for robot brains",
       "summary": "Delft- and Zurich-based LatentWorlds closed a $31M seed round led by Northzone, according to the company, to build infrastructure that takes physical-AI teams from data collection through dataset creation, training and evaluation. The company says its own data format speeds up access and cuts storage, and plans a San Francisco office in 2027.",
