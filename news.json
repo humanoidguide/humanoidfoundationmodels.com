@@ -6,7 +6,7 @@
       "iso": "2026-12-14",
       "chip": "Simulation",
       "title": "InSpatio open-sources a sim-only route to real robots",
-      "summary": "Shanghai's InSpatio has open-sourced INSPATIO-R2S2R, a pipeline that rebuilds a real workcell as a digital twin, generates training trajectories in simulation and deploys the result straight to hardware. A π0.5 policy trained only on 4,400 simulated trajectories – made in 2.8 hours on eight GPUs – hit 92% real-robot success on seen products and 80% on unseen ones in a dual-arm pick-and-place test, according to the company; code is Apache 2.0 and 1,000-plus product assets are CC BY 4.0.",
+      "summary": "Shanghai's InSpatio has open-sourced INSPATIO-R2S2R, a pipeline that rebuilds a real workcell as a digital twin, generates training trajectories in simulation and deploys the result straight to hardware. A π0.5 policy fine-tuned only on 4,400 simulated trajectories – made in 2.8 hours on eight GPUs – hit 92% real-robot success on seen products and 80% on unseen ones in a dual-arm pick-and-place test, according to the company; code is Apache 2.0 and 1,000-plus product assets are CC BY 4.0.",
       "source": "InSpatio (PR Newswire)",
       "date": "14 Dec 2026",
       "url": "https://www.prnewswire.com/news-releases/inspatio-open-sources-full-stack-real2sim2real-system-enabling-real-world-deployment-of-embodied-ai-models-using-only-simulation-data-302967123.html",
