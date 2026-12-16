@@ -81,6 +81,17 @@
     },
     {
       "iso": "2026-12-08",
+      "chip": "Training",
+      "title": "Generalist trains GEN-1.6 in a day on 1.4% of the compute",
+      "summary": "Generalist says GEN-1.6 beats GEN-1.5 after one day of pretraining instead of eight months, using 1.4% of the compute. It credits stacked algorithmic and architectural changes, which it puts at a 71x efficiency gain. According to the company, error on unseen physical tasks falls by about 15% and long-context recall reaches 99%, up from about 20%. Access is limited to early-access partners and an API waitlist.",
+      "source": "Generalist",
+      "date": "8 Dec 2026",
+      "url": "https://generalistai.com/blog/gen-1.6",
+      "image": "https://generalistai.com/assets/pages/blog/gen-1.6/assets/generalist-gen-1p6-cover.webp",
+      "credit": "Image © Generalist"
+    },
+    {
+      "iso": "2026-12-08",
       "chip": "Training Data",
       "title": "Mecka hits $1.4B selling human video to robot labs",
       "summary": "Robot-data startup Mecka has raised a $126M Series C led by Lightspeed at a $1.4B valuation, two months after its $60M Series B, according to TechCrunch and the company. Mecka records people doing physical tasks from a first-person view and sells the footage to AI labs training humanoid and industrial robot models, and says it has passed $100M in annualised revenue.",
