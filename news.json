@@ -5,8 +5,8 @@
     {
       "iso": "2026-12-17",
       "chip": "VLA",
-      "title": "Physical Intelligence stretches π1 to seven-minute tasks",
-      "summary": "Physical Intelligence's new π1 is built on action-native multimodal pretraining and can keep working on a task for close to seven minutes without human help, up from 39 seconds for π0.7 in April, according to the company. Partners get access through an API beta rather than open weights.",
+      "title": "Physical Intelligence pushes π1's task horizon to seven minutes",
+      "summary": "Physical Intelligence's new π1 is built on action-native multimodal pretraining and reaches a task horizon of just under seven minutes – the task length, in expert-teleoperator time, at which its estimated progress hits 50% – up from 39 seconds for π0.7 in April, according to the company. It is not an open release: partners get access through a waitlisted API beta.",
       "source": "humanoid.guide",
       "date": "17 Dec 2026",
       "url": "https://humanoid.guide/physical-intelligence-releases-%CF%801-robot-foundation-model/?utm_source=microsite&utm_medium=referral&utm_campaign=fo2026&utm_content=briefing",
