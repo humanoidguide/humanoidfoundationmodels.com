@@ -15,6 +15,17 @@
     },
     {
       "iso": "2026-12-16",
+      "chip": "Research",
+      "title": "A Unitree G1 learns table tennis from onboard cameras alone",
+      "summary": "Researchers at the University of Hong Kong and Kinetix built SMASH, a whole-body reinforcement-learning policy that lets a Unitree G1 rally using only a head-mounted stereo camera and a Jetson Orin, with under 20 ms from perception to action and motion priors taken from 20 hours of a pro player’s mocap, according to the team. It handles casual opponents but not elite players, and spin is still on the to-do list.",
+      "source": "IEEE Spectrum",
+      "date": "16 Dec 2026",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "art": "yellow",
+      "artTitle": "Eyes on the ball"
+    },
+    {
+      "iso": "2026-12-16",
       "chip": "Training Data",
       "title": "Kinetic Blocks hands its data marketplace to AI agents",
       "summary": "Oslo's Kinetic Blocks is building two agents for its robot-training-data marketplace: Kin helps suppliers package and list recordings in formats such as LeRobot, while Kib turns plain-language requests into shortlists of verified datasets – a person still approves payment. The buyer waitlist opened on 14 December, and the platform counts more than 300 suppliers and 1,000+ verified hours, though the agent tools are still in development.",
