@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-18",
+      "chip": "Whole-Body Control",
+      "title": "NVIDIA's SuperSONIC puts walking, stairs and grasping in one humanoid stack",
+      "summary": "NVIDIA's GEAR lab has shown SuperSONIC, a three-layer system that pairs a 50 Hz whole-body controller with a perceptive policy built on GR00T 2 Lightning or Qwen3.5 and an agentic planner, running on a Jetson Thor-equipped Unitree G1. According to NVIDIA, it reached 97% success navigating unseen rooms and 94% on tabletop pickups after training on roughly 8,800 hours of simulation and 1,470 hours of real teleoperation; code is listed as coming soon.",
+      "source": "NVIDIA Research",
+      "date": "18 Dec 2026",
+      "url": "https://nvlabs.github.io/SuperSONIC/",
+      "art": "dark",
+      "artTitle": "One stack, every skill"
+    },
+    {
+      "iso": "2026-12-17",
+      "chip": "Training Data",
+      "title": "Unitree opens 300+ hours of G1 whole-body data",
+      "summary": "Unitree has released version 3.0 of its UnifoLM-WBT dataset on Hugging Face: more than 300 hours and 25,760 teleoperated episodes across 213 tasks in eight settings, from kitchens to logistics. Each frame pairs four camera streams and the G1's full joint state with the operator's SMPL body pose, in LeRobot format for streaming per task.",
+      "source": "Unitree (Hugging Face)",
+      "date": "17 Dec 2026",
+      "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "art": "green",
+      "artTitle": "300 hours, open"
+    },
+    {
       "iso": "2026-12-17",
       "chip": "VLA",
       "title": "Physical Intelligence pushes π1's task horizon to seven minutes",
