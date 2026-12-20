@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-17",
+      "chip": "Sim-to-Real",
+      "title": "URA fixes humanoid motion trackers with minutes of real data",
+      "summary": "A new paper presents URA, which uses a world-action-value transformer pretrained across 61 humanoids to calibrate on a few minutes of real rollouts and then improve trackers through imagined ones – including outside policies such as GEAR-SONIC and ScaleBFM. On healthy and aged Unitree G1s, 5–10 minutes of real data cut tracking error on unseen motions by 5–21%, according to the authors.",
+      "source": "arXiv",
+      "date": "17 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.29055",
+      "art": "green",
+      "artTitle": "Minutes, not months"
+    },
+    {
+      "iso": "2026-12-17",
       "chip": "Training Data",
       "title": "X Square trains whole-body skills without robot demos",
       "summary": "XRZero-G1 records people wearing a tracking headband and holding sensor grippers, then trains X Square's WALL-OSS-1.0 model on that data with no robot demonstrations of the target task. On mobile tasks it averaged 53.75% success against 32.5% for GR00T N1.7 and 30% for π0.5, according to the company, which has published a 100-hour dataset preview and code.",
