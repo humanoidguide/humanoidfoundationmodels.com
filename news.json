@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-21",
+      "chip": "Embodied Models",
+      "title": "TaichuAI halves its embodied model to 4B and opens the weights",
+      "summary": "TaichuAI has released ZDTaichu5.1-4B, an open-weight model built on a Qwen3.5-4B decoder that turns text, images and video into plans and executable Python robot-control code, which then calls existing VLA skills. According to TaichuAI, it averages 71.06 across 14 vision and spatial benchmarks with less than half the parameters of its previous 9B model, though the specialist weights behind its RoboDojo result are not part of the release.",
+      "source": "TaichuAI (Hugging Face)",
+      "date": "21 Dec 2026",
+      "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B",
+      "art": "yellow",
+      "artTitle": "Smaller, open, code-first"
+    },
+    {
+      "iso": "2026-12-18",
+      "chip": "Whole-Body Control",
+      "title": "A humanoid learns to steer a wheelchair by feel",
+      "summary": "Researchers trained a humanoid whole-body policy by having it push simulated fixed-axle equipment and rewarding it for tracking the equipment's motion, so the deployed policy needs only its own sensors and grasp inputs. According to the authors, success across 48 simulated conditions rose from 7% for the best baseline to 70%, and on a physical wheelchair heading drift fell by about 92%, with the gains carrying over to an industrial trolley without fine-tuning.",
+      "source": "arXiv",
+      "date": "18 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.30814",
+      "art": "green",
+      "artTitle": "Pushing, learned"
+    },
+    {
       "iso": "2026-12-19",
       "chip": "VLA",
       "title": "X-Humanoid gives its wheeled worker two kinds of brain",
