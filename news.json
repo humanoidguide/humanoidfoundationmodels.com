@@ -48,6 +48,17 @@
     },
     {
       "iso": "2026-12-17",
+      "chip": "World Models",
+      "title": "RoboForcing opens a 30B world model for hands and grippers",
+      "summary": "RoboForcing maps human hands and robot grippers to one shared action format, then predicts the video that follows, after training on 7,227 hours of human and robot footage. The distilled version needs four steps instead of 40, and the weights are out under Apache 2.0. According to the authors, it cut hand-keypoint error by 67% against Cosmos3 Nano on 30 human test clips; the paper reports video prediction, not robot task success.",
+      "source": "arXiv",
+      "date": "17 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.28590",
+      "art": "dark",
+      "artTitle": "Four steps, not 40"
+    },
+    {
+      "iso": "2026-12-17",
       "chip": "Dexterity",
       "title": "WISP lets a VLM write a robot hand's policy weights directly",
       "summary": "WISP has a vision-language model design a small network and write its weights from scratch, then revise them between rollouts by reviewing camera images and touch and joint traces – no gradients, demonstrations or rewards. In simulation it came within 2.5 points of PPO using at most 32 rollouts per task, and on a real hand it produced policies for six tasks in 2–13 rollouts each, according to the authors.",
