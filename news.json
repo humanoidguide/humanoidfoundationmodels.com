@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-22",
+      "chip": "Training",
+      "title": "Figure sets 400 robots washing dishes to train its models",
+      "summary": "The Loop is a research facility where 400 humanoids practice washing dishes and loading dishwashers, upload their successes and failures every five minutes, and get updated policies back over the air. Figure calls it the largest facility of its kind for real-world reinforcement learning at fleet scale; the announcement gives no performance results.",
+      "source": "Figure",
+      "date": "22 Dec 2026",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+      "credit": "Image © Figure"
+    },
+    {
       "iso": "2026-12-21",
       "chip": "World Models",
       "title": "REARVIEW gives a humanoid a memory for what it can no longer see",
