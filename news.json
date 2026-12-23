@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-22",
+      "chip": "Agents",
+      "title": "Stanford's HomeBody lets a G1 map a home, then plan its own chores",
+      "summary": "A vision-language model steers the Unitree G1 through a space, a coding agent rebuilds it as a simulated twin, and the robot then calls reusable skills one at a time with no task-specific training. In simulated multi-object tasks it succeeded 36.7% of the time against 0% for the Ψ0 VLA, according to the authors, who also note that the robot pauses between skills while the model reasons.",
+      "source": "arXiv",
+      "date": "22 Dec 2026",
+      "url": "https://arxiv.org/html/2612.36163",
+      "art": "green",
+      "artTitle": "Explore, remember, act"
+    },
+    {
+      "iso": "2026-12-22",
       "chip": "Training",
       "title": "Figure sets 400 robots washing dishes to train its models",
       "summary": "The Loop is a research facility where 400 humanoids practice washing dishes and loading dishwashers, upload their successes and failures every five minutes, and get updated policies back over the air. Figure calls it the largest facility of its kind for real-world reinforcement learning at fleet scale; the announcement gives no performance results.",
