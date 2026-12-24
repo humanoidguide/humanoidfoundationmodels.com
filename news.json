@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-23",
+      "chip": "Training",
+      "title": "Ego2Dex teaches robot hands from 2,000 hours of human video",
+      "summary": "Fudan University, Robbyant and the Shanghai Innovation Institute map human and robot hands into one shared latent space, so first-person human footage can pretrain a world-action model. In the authors' five real-world tasks, that pretraining lifted success from 18% to 45%, against 41% for GR00T N1.7.",
+      "source": "arXiv",
+      "date": "23 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.39252",
+      "art": "yellow",
+      "artTitle": "Human hands, robot hands"
+    },
+    {
       "iso": "2026-12-22",
       "chip": "Agents",
       "title": "Stanford's HomeBody lets a G1 map a home, then plan its own chores",
@@ -56,6 +67,17 @@
       "url": "https://humanoid.guide/x-humanoid-unveils-wheeled-humanoid-for-industrial-work/?utm_source=microsite&utm_medium=referral&utm_campaign=fo2026&utm_content=briefing",
       "image": "https://humanoid.guide/wp-content/uploads/2026/12/x-humanoid-unveils-wheeled-humanoid-for-industrial-work.jpg",
       "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-18",
+      "chip": "Training",
+      "title": "ResetBot has coding agents write a humanoid's practice drills",
+      "summary": "Instead of copying human motion, the policy learns from mid-task starting states that a coding agent generates and checks in simulation. The best version topped 97% training success on all five simulated tasks, according to the authors, but a real Unitree G1 using motion capture placed its box in 17 of 26 tries.",
+      "source": "arXiv",
+      "date": "18 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.31359",
+      "image": "https://arxiv.org/html/2612.31359v1/resetbot-hardware-placement.png",
+      "credit": "Image: Yifan Lin et al. / arXiv, CC BY 4.0"
     },
     {
       "iso": "2026-12-18",
