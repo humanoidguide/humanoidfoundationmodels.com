@@ -39,7 +39,7 @@
       "iso": "2026-12-21",
       "chip": "Foundation Models",
       "title": "OpenAI says GPT-Ada handles robot tasks it never trained on",
-      "summary": "The invite-only model beat earlier OpenAI models across 50 home and factory tasks, both in simulation and on a real robot, according to OpenAI, which publishes no scores for that test. In a piano demo with a researcher giving feedback, the robot went from missing 12 of 59 notes to playing them all in under 20 minutes; OpenAI says it's still early days for robotics.",
+      "summary": "The invite-only model beat earlier OpenAI models across 50 home and factory tasks, both in simulation and on a real robot, according to OpenAI. Its real-world chart shows a mean reward of 0.79 out of 1, against 0.58 for the best earlier model. In a piano demo with a researcher giving feedback, the robot went from missing 12 of 59 notes to playing them all in under 20 minutes; OpenAI says it's still early days for robotics.",
       "source": "OpenAI",
       "date": "21 Dec 2026",
       "url": "https://openai.com/index/voyager/",
