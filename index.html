@@ -464,9 +464,9 @@
     <h2>This week in robot intelligence.</h2>
     <p class="sub">Hand-picked foundation-model and embodied-AI news from the humanoid.guide desk &mdash; the same signals we track for the report.</p>
     <div class="news-grid" id="hg-news-grid"><!-- BRIEFING:START -->
-      <a class="news-card" href="https://arxiv.org/abs/2612.41209" target="_blank" rel="noopener"><div class="news-art dark"><span class="news-chip">Benchmarks</span><span class="news-art-title">Scored by stage</span></div><div class="news-body"><h3>EngineAI&#x27;s AWKN-Mark scores humanoids stage by stage</h3><p>The EngineAI-led benchmark splits 18 whole-body tasks for the T800 Pro into 62 scored stages, so two models with the same success rate can still be told apart. In a four-task check, simulation ranked Awaken-HI and GR00T N1.7 in the same order as the real robot, but underestimated success in seven of eight comparisons, according to the authors.</p><div class="news-meta"><b>arXiv</b> · 24 Dec 2026 →</div></div></a>
-      <a class="news-card" href="https://arxiv.org/abs/2612.41454" target="_blank" rel="noopener"><div class="news-art yellow"><span class="news-chip">World Models</span><span class="news-art-title">WAM vs VLA</span></div><div class="news-body"><h3>World-action model edges out a VLA in a matched test</h3><p>Researchers from Peking University, SUSTech and NUS trained both kinds of robot policy on the same demonstrations and schedules, and the world-action model won 62 of 114 simulated tasks, tied 20 and lost 32. Take away its video-prediction training and it fell behind the VLA in all six settings tested, according to the authors; the real-world trials used a single Franka arm, not a humanoid.</p><div class="news-meta"><b>arXiv</b> · 24 Dec 2026 →</div></div></a>
-      <a class="news-card" href="https://arxiv.org/abs/2612.39252" target="_blank" rel="noopener"><div class="news-art yellow"><span class="news-chip">Training</span><span class="news-art-title">Human hands, robot hands</span></div><div class="news-body"><h3>Ego2Dex teaches robot hands from 2,000 hours of human video</h3><p>Fudan University, Robbyant and the Shanghai Innovation Institute map human and robot hands into one shared latent space, so first-person human footage can pretrain a world-action model. In the authors&#x27; five real-world tasks, that pretraining lifted success from 18% to 45%, against 41% for GR00T N1.7.</p><div class="news-meta"><b>arXiv</b> · 23 Dec 2026 →</div></div></a>
+      <a class="news-card" href="https://arxiv.org/html/2612.40758" target="_blank" rel="noopener"><div class="news-art green"><span class="news-chip">Training</span><span class="news-art-title">Human motion first</span></div><div class="news-body"><h3>25 hours of human motion cut a humanoid&#x27;s robot-data bill</h3><p>Hi-H2H slips a round of human demonstrations, recorded with a wearable rig, between pretraining and robot training. On a Tiangong 3.0 with two hours of robot data, real-world success across five tasks rose from 50% to 84% for GR00T and from 34% to 76% for FasterWAM, according to the authors, with 10 trials per task.</p><div class="news-meta"><b>arXiv</b> · 24 Dec 2026 →</div></div></a>
+      <a class="news-card" href="https://arxiv.org/html/2612.40532" target="_blank" rel="noopener"><div class="news-art dark"><span class="news-chip">Benchmarks</span><span class="news-art-title">LLMs, two hands</span></div><div class="news-body"><h3>Frontier LLMs get two robot hands – and the best succeeds 45% of the time</h3><p>WorldEngine&#x27;s WEDex benchmark let seven general-purpose models drive a two-armed robot with five-fingered hands through 33 real-world tasks. GPT-6.3 Astra came out on top at 45.2%, but only five tasks worked in all ten attempts, according to the authors; the rig is a bimanual setup, not a full humanoid.</p><div class="news-meta"><b>arXiv</b> · 24 Dec 2026 →</div></div></a>
+      <a class="news-card" href="https://arxiv.org/html/2612.40660" target="_blank" rel="noopener"><div class="news-art yellow"><span class="news-chip">Control</span><span class="news-art-title">Steer by keypoints</span></div><div class="news-body"><h3>SteerWBC steers a G1 by a handful of body points</h3><p>The controller, from BIGAI, Peking University and others, follows targets for wrists, pelvis, head or ankles instead of a full-body reference motion. Paired with GR00T N1.7, it completed 41 of 60 manipulation trials on a real Unitree G1, according to the authors – with motion capture tracking the robot&#x27;s position.</p><div class="news-meta"><b>arXiv</b> · 24 Dec 2026 →</div></div></a>
     <!-- BRIEFING:END --></div>
     <!-- BRIEFING-LD:START -->
     <script type="application/ld+json">
@@ -478,20 +478,20 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "EngineAI's AWKN-Mark scores humanoids stage by stage",
-      "url": "https://arxiv.org/abs/2612.41209"
+      "name": "25 hours of human motion cut a humanoid's robot-data bill",
+      "url": "https://arxiv.org/html/2612.40758"
     },
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "World-action model edges out a VLA in a matched test",
-      "url": "https://arxiv.org/abs/2612.41454"
+      "name": "Frontier LLMs get two robot hands – and the best succeeds 45% of the time",
+      "url": "https://arxiv.org/html/2612.40532"
     },
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Ego2Dex teaches robot hands from 2,000 hours of human video",
-      "url": "https://arxiv.org/abs/2612.39252"
+      "name": "SteerWBC steers a G1 by a handful of body points",
+      "url": "https://arxiv.org/html/2612.40660"
     }
   ]
 }

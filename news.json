@@ -4,6 +4,39 @@
   "items": [
     {
       "iso": "2026-12-24",
+      "chip": "Training",
+      "title": "25 hours of human motion cut a humanoid's robot-data bill",
+      "summary": "Hi-H2H slips a round of human demonstrations, recorded with a wearable rig, between pretraining and robot training. On a Tiangong 3.0 with two hours of robot data, real-world success across five tasks rose from 50% to 84% for GR00T and from 34% to 76% for FasterWAM, according to the authors, with 10 trials per task.",
+      "source": "arXiv",
+      "date": "24 Dec 2026",
+      "url": "https://arxiv.org/html/2612.40758",
+      "art": "green",
+      "artTitle": "Human motion first"
+    },
+    {
+      "iso": "2026-12-24",
+      "chip": "Benchmarks",
+      "title": "Frontier LLMs get two robot hands – and the best succeeds 45% of the time",
+      "summary": "WorldEngine's WEDex benchmark let seven general-purpose models drive a two-armed robot with five-fingered hands through 33 real-world tasks. GPT-6.3 Astra came out on top at 45.2%, but only five tasks worked in all ten attempts, according to the authors; the rig is a bimanual setup, not a full humanoid.",
+      "source": "arXiv",
+      "date": "24 Dec 2026",
+      "url": "https://arxiv.org/html/2612.40532",
+      "art": "dark",
+      "artTitle": "LLMs, two hands"
+    },
+    {
+      "iso": "2026-12-24",
+      "chip": "Control",
+      "title": "SteerWBC steers a G1 by a handful of body points",
+      "summary": "The controller, from BIGAI, Peking University and others, follows targets for wrists, pelvis, head or ankles instead of a full-body reference motion. Paired with GR00T N1.7, it completed 41 of 60 manipulation trials on a real Unitree G1, according to the authors – with motion capture tracking the robot's position.",
+      "source": "arXiv",
+      "date": "24 Dec 2026",
+      "url": "https://arxiv.org/html/2612.40660",
+      "art": "yellow",
+      "artTitle": "Steer by keypoints"
+    },
+    {
+      "iso": "2026-12-24",
       "chip": "Benchmarks",
       "title": "EngineAI's AWKN-Mark scores humanoids stage by stage",
       "summary": "The EngineAI-led benchmark splits 18 whole-body tasks for the T800 Pro into 62 scored stages, so two models with the same success rate can still be told apart. In a four-task check, simulation ranked Awaken-HI and GR00T N1.7 in the same order as the real robot, but underestimated success in seven of eight comparisons, according to the authors.",
