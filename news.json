@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-24",
+      "chip": "Benchmarks",
+      "title": "EngineAI's AWKN-Mark scores humanoids stage by stage",
+      "summary": "The EngineAI-led benchmark splits 18 whole-body tasks for the T800 Pro into 62 scored stages, so two models with the same success rate can still be told apart. In a four-task check, simulation ranked Awaken-HI and GR00T N1.7 in the same order as the real robot, but underestimated success in seven of eight comparisons, according to the authors.",
+      "source": "arXiv",
+      "date": "24 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.41209",
+      "art": "dark",
+      "artTitle": "Scored by stage"
+    },
+    {
+      "iso": "2026-12-24",
+      "chip": "World Models",
+      "title": "World-action model edges out a VLA in a matched test",
+      "summary": "Researchers from Peking University, SUSTech and NUS trained both kinds of robot policy on the same demonstrations and schedules, and the world-action model won 62 of 114 simulated tasks, tied 20 and lost 32. Take away its video-prediction training and it fell behind the VLA in all six settings tested, according to the authors; the real-world trials used a single Franka arm, not a humanoid.",
+      "source": "arXiv",
+      "date": "24 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "art": "yellow",
+      "artTitle": "WAM vs VLA"
+    },
+    {
       "iso": "2026-12-23",
       "chip": "Training",
       "title": "Ego2Dex teaches robot hands from 2,000 hours of human video",
