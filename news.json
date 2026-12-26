@@ -59,6 +59,28 @@
     },
     {
       "iso": "2026-12-23",
+      "chip": "Foundation Models",
+      "title": "Lento 1.0 trades some accuracy for sub-second robot decisions",
+      "summary": "Striding AI's open-weight 27B robot agent, trained only in simulation, averaged 0.89 seconds per action on a Franka arm against 11.10 for cloud-served GPT-6 Astra, according to the company. The slower model was still the more reliable one: 97.5% success versus 82.5% over 40 trials.",
+      "source": "Striding AI (PR Newswire)",
+      "date": "23 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/striding-ais-lento-1-0-brings-accurate-split-second-decision-making-to-robots-302974397.html",
+      "art": "green",
+      "artTitle": "0.89 s per action"
+    },
+    {
+      "iso": "2026-12-23",
+      "chip": "Whole-Body Control",
+      "title": "LatentBFM runs a G1 on one frozen policy",
+      "summary": "Poses, reference motions and reward functions all become prompts for the same controller, built at Huazhong University of Science and Technology. In simulation it held 270 of 300 pose goals versus 241 for the UFO-192M baseline, according to the authors, and it ran on a real Unitree G1 without retraining – with a safety harness overhead, and no vision or object handling tested.",
+      "source": "arXiv",
+      "date": "23 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.39159",
+      "art": "dark",
+      "artTitle": "One policy, many prompts"
+    },
+    {
+      "iso": "2026-12-23",
       "chip": "Training",
       "title": "Ego2Dex teaches robot hands from 2,000 hours of human video",
       "summary": "Fudan University, Robbyant and the Shanghai Innovation Institute map human and robot hands into one shared latent space, so first-person human footage can pretrain a world-action model. In the authors' five real-world tasks, that pretraining lifted success from 18% to 45%, against 41% for GR00T N1.7.",
