@@ -59,6 +59,17 @@
     },
     {
       "iso": "2026-12-23",
+      "chip": "Research",
+      "title": "SSPARC lets you steer a G1 with a live stream of text",
+      "summary": "The controller turns overlapping language instructions into whole-body motion on the fly, and gets the robot back up when it falls. It completed 97.1% of motions in one simulated benchmark and transferred to a real Unitree G1 without extra training, according to the authors.",
+      "source": "arXiv",
+      "date": "23 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.39819",
+      "art": "dark",
+      "artTitle": "Text to motion"
+    },
+    {
+      "iso": "2026-12-23",
       "chip": "Foundation Models",
       "title": "Lento 1.0 trades some accuracy for sub-second robot decisions",
       "summary": "Striding AI's open-weight 27B robot agent, trained only in simulation, averaged 0.89 seconds per action on a Franka arm against 11.10 for cloud-served GPT-6 Astra, according to the company. The slower model was still the more reliable one: 97.5% success versus 82.5% over 40 trials.",
@@ -89,6 +100,17 @@
       "url": "https://arxiv.org/abs/2612.39252",
       "art": "yellow",
       "artTitle": "Human hands, robot hands"
+    },
+    {
+      "iso": "2026-12-22",
+      "chip": "Simulation",
+      "title": "Litchi trains robots in sim, then peels 19 of 20 cucumbers",
+      "summary": "Beijing's Litchi has coding agents help build the physics inside its Litchi World simulator. Policies frozen before real-robot tests peeled cucumbers in 19 of 20 trials and scanned a medicine-box barcode in 8 of 10, according to the company, which doesn't name the robot hardware on its project page.",
+      "source": "Litchi",
+      "date": "22 Dec 2026",
+      "url": "https://www.litchibot.com/world.en.html",
+      "image": "https://www.litchibot.com/assets/forge/demos-1221/stills/01_01_turn_calendar_page_20261221_v2_poster.jpg",
+      "credit": "Image © Litchi"
     },
     {
       "iso": "2026-12-22",
