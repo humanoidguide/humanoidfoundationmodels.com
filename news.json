@@ -59,6 +59,17 @@
     },
     {
       "iso": "2026-12-23",
+      "chip": "Foundation Models",
+      "title": "Phancy opens a 4B robot planner that runs without the cloud",
+      "summary": "Phai-E1 breaks a job into steps, calls the robot's skills and replans when one fails. Pairing it with π0.5 lifted average LIBERO-Pro success from 53% to 75%, according to the company, though the LIBERO-10 set barely moved (49% to 50%) – and the real-robot demo used a Franka arm, not a humanoid.",
+      "source": "Phanthy Motus",
+      "date": "23 Dec 2026",
+      "url": "https://motus.phanthy.com/en/updates/phai-e1",
+      "image": "https://agi-phanthy-dev-1252788780.cos.ap-beijing.myqcloud.com/resource-center/uploads/changelog-phai-e1-cover.png",
+      "credit": "Image © Phanthy Motus"
+    },
+    {
+      "iso": "2026-12-23",
       "chip": "Research",
       "title": "SSPARC lets you steer a G1 with a live stream of text",
       "summary": "The controller turns overlapping language instructions into whole-body motion on the fly, and gets the robot back up when it falls. It completed 97.1% of motions in one simulated benchmark and transferred to a real Unitree G1 without extra training, according to the authors.",
