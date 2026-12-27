@@ -60,7 +60,7 @@
     {
       "iso": "2026-12-23",
       "chip": "Foundation Models",
-      "title": "Phancy opens a 4B robot planner that runs without the cloud",
+      "title": "Phanthy opens a 4B robot planner that runs without the cloud",
       "summary": "Phai-E1 breaks a job into steps, calls the robot's skills and replans when one fails. Pairing it with π0.5 lifted average LIBERO-Pro success from 53% to 75%, according to the company, though the LIBERO-10 set barely moved (49% to 50%) – and the real-robot demo used a Franka arm, not a humanoid.",
       "source": "Phanthy Motus",
       "date": "23 Dec 2026",
