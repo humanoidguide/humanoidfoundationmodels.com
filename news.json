@@ -5,6 +5,17 @@
     {
       "iso": "2026-12-28",
       "chip": "VLA",
+      "title": "AgiBot's X2 sells drinks on a VLA – 10,000 orders in",
+      "summary": "XMan-VLA tunes pretrained robot models to fetch drinks at retail kiosks in more than four Chinese cities, where the X2 humanoid filled 98% of over 10,000 orders without an operator stepping in, according to AgiBot's researchers. In simulation it got the right drink in 98 of 100 trials, against 40 for plain fine-tuning.",
+      "source": "arXiv",
+      "date": "28 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.44350",
+      "image": "https://xman-vla.github.io/materials/images/kiosk-cover.webp",
+      "credit": "Image © AgiBot"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "VLA",
       "title": "Dexmal opens a 5B robot model that does better when it thinks first",
       "summary": "DM1-Flash completed 336 of 534 real-robot trials across 178 tasks without task-specific training, or 62.9%, against 24.2% for its predecessor DM0.5, according to Dexmal. Switch off its reasoning mode and that drops to 54.9%. The weights are out under Apache 2.0, but its humanoid results come from a simulated Unitree G1.",
       "source": "Dexmal (Hugging Face)",
