@@ -25,6 +25,17 @@
       "credit": "Image © Humanoid Guide"
     },
     {
+      "iso": "2026-12-25",
+      "chip": "Whole-Body Control",
+      "title": "AtomBFM controls a G1 one body part at a time",
+      "summary": "The model splits humanoid control into 30 separate targets, such as wrist position or heading, that can be mixed and changed mid-run – and new ones can be added without motion demonstrations. On a real Unitree G1 it completed 29 of 30 trials across three tasks, according to the authors, though the extra training made whole-body tracking slightly less precise.",
+      "source": "arXiv",
+      "date": "25 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.42238",
+      "image": "https://arxiv.org/html/2612.42238v1/experiment_simulation_actions.png",
+      "credit": "Image: Chao Yang et al. / arXiv, CC BY 4.0"
+    },
+    {
       "iso": "2026-12-24",
       "chip": "VLA",
       "title": "XPeng's IRON gets better at judging height",
