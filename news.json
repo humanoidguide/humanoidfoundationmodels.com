@@ -15,6 +15,39 @@
     },
     {
       "iso": "2026-12-28",
+      "chip": "World Models",
+      "title": "γ₀ puts a G1 to work on chores – and finishes 30 of 40",
+      "summary": "Gamma Robotics and China Telecom's TeleAI trained the 6.5B world-action model on over 11,000 hours of first-person video. On four household tasks with a real Unitree G1, it succeeded 75% of the time against 52.5% for the best rival tested, according to the authors. Making the bed was hardest: six out of ten.",
+      "source": "arXiv",
+      "date": "28 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.44265",
+      "image": "https://gamma0-robotics.github.io/assets/posters/film-v52-en.webp",
+      "credit": "Image © Gamma Robotics / TeleAI"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "World Models",
+      "title": "Hi-AM runs a biped on a 0.9B world-action model",
+      "summary": "The small model runs entirely on the robot's own Jetson Thor. It completed 34 of 40 whole-body trials, twice as many as π0.5, according to the team from the Beijing Humanoid Robot Innovation Center.",
+      "source": "arXiv",
+      "date": "28 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.44425",
+      "art": "dark",
+      "artTitle": "0.9B, all onboard"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "VLA",
+      "title": "AlphaBrain 2.0 gives AI² Robotics' robots a longer memory",
+      "summary": "The model squeezes its interaction history into a memory that never grows. When the robot can't see everything it needs, that lifts success to 2.43 times a version without memory, according to AI² Robotics. On real AlphaBot 2 tasks it averaged 77.5%.",
+      "source": "arXiv",
+      "date": "28 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.45040",
+      "art": "yellow",
+      "artTitle": "Memory that stays small"
+    },
+    {
+      "iso": "2026-12-28",
       "chip": "Whole-Body Control",
       "title": "FlashMimic learns 129,000 motions in 90 minutes on one GPU",
       "summary": "The controller skips the learned world model and trains directly in physics simulation, finishing 99.97% of the clips without a fall and drifting 58.9% less than a world-model rival on the same budget, according to its authors. It also ran on a real Unitree G1 – 40 flat-ground trials, with a slack safety tether.",
