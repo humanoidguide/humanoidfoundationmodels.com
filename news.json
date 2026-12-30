@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-29",
+      "chip": "Benchmarks",
+      "title": "BAAI tests 59 robot and world models – and finds wide gaps",
+      "summary": "REAL scores physical AI on safety, cost and efficiency as well as task success. VLAs and world-action models stayed weak on unseen tasks despite long post-training, while policies built on multimodal models such as GPT-6 Astra generalized well but still fell short of what deployment demands, according to the Beijing institute.",
+      "source": "arXiv",
+      "date": "29 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.46224",
+      "art": "green",
+      "artTitle": "59 models tested"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "Whole-Body Control",
+      "title": "FlashMimic learns 129,000 motions in 90 minutes on one GPU",
+      "summary": "The controller skips the learned world model and trains directly in physics simulation, finishing 99.97% of the clips without a fall and drifting 58.9% less than a world-model rival on the same budget, according to its authors. It also ran on a real Unitree G1 – 40 flat-ground trials, with a slack safety tether.",
+      "source": "arXiv",
+      "date": "28 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.45543",
+      "image": "https://flashmimic.github.io/og-card.png",
+      "credit": "Image © FlashMimic team"
+    },
+    {
       "iso": "2026-12-28",
       "chip": "VLA",
       "title": "AgiBot's X2 sells drinks on a VLA – 10,000 orders in",
