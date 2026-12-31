@@ -3,6 +3,28 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-30",
+      "chip": "VLA",
+      "title": "AnthroVLA steers a G1 by its wrists and ankles",
+      "summary": "Tsinghua, Peking University and Galbot pretrained the model on about 50,000 hours of first-person human video. A real Unitree G1 averaged 82.5% across four household tasks, against 72.5% for GR00T N1.7, according to the authors. Chaining all four in one run worked 40% of the time.",
+      "source": "arXiv",
+      "date": "30 Dec 2026",
+      "url": "https://arxiv.org/html/2612.49157",
+      "image": "https://arxiv.org/html/2612.49157v1/fig_teaser.png",
+      "credit": "Image: Xuchuan Chen et al. / arXiv, CC BY 4.0"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "Simulation",
+      "title": "Alibaba's Amap trains shelf-stocking robots on simulation alone",
+      "summary": "About 1,000 synthetic demonstrations from ABot-Sim 0 took real dual-arm robots to 91.67% success at restocking, up from 71.67% with 600, according to Amap. It has opened a library of more than 3,500 3D objects, under a non-commercial licence.",
+      "source": "Amap (PR Newswire)",
+      "date": "30 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/alibabas-amap-unveils-abot-sim-0-embodied-simulation-platform-for-training-robots-to-tackle-real-world-tasks-302976359.html",
+      "art": "yellow",
+      "artTitle": "Trained in simulation"
+    },
+    {
       "iso": "2026-12-29",
       "chip": "Benchmarks",
       "title": "BAAI tests 59 robot and world models – and finds wide gaps",
