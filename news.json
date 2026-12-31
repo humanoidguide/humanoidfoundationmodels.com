@@ -4,6 +4,28 @@
   "items": [
     {
       "iso": "2026-12-30",
+      "chip": "Foundation Models",
+      "title": "Xiaomi's new robot model folds 3,294 boxes in 20 hours",
+      "summary": "Two robots running Xiaomi-Robotics-2 worked the shift autonomously at its EV factory, according to Xiaomi, which gives no intervention count. On 48 open-ended tasks without fine-tuning, the model succeeded in 54.2% of trials – and just 27.8% when tools were involved. The weights aren't out yet, but Xiaomi plans to open them.",
+      "source": "Xiaomi Robotics",
+      "date": "30 Dec 2026",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "image": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/matrix/cover-mixed.webp?v=20261228",
+      "credit": "Image © Xiaomi"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "VLA",
+      "title": "Dobot paper skips robot pretraining and still edges past π0.5",
+      "summary": "Built on Qwen3.5-4B and 18.7 hours of simulated demos, the policy succeeded in 23.3% of trials across HumanoidDojo's 40 main tasks, against 21.5% for π0.5, according to the authors. Xiaomi-Robotics-1, pretrained on 100,000+ hours, reached 30.8%. All of it is simulation.",
+      "source": "arXiv",
+      "date": "30 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.47654",
+      "art": "green",
+      "artTitle": "No robot pretraining"
+    },
+    {
+      "iso": "2026-12-30",
       "chip": "VLA",
       "title": "AnthroVLA steers a G1 by its wrists and ankles",
       "summary": "Tsinghua, Peking University and Galbot pretrained the model on about 50,000 hours of first-person human video. A real Unitree G1 averaged 82.5% across four household tasks, against 72.5% for GR00T N1.7, according to the authors. Chaining all four in one run worked 40% of the time.",
