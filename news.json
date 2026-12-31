@@ -83,10 +83,10 @@
       "iso": "2026-12-28",
       "chip": "VLA",
       "title": "AlphaBrain 2.0 gives AI² Robotics' robots a longer memory",
-      "summary": "The model squeezes its interaction history into a memory that never grows. When the robot can't see everything it needs, that lifts success to 2.43 times a version without memory, according to AI² Robotics. On real AlphaBot 2 tasks it averaged 77.5%.",
-      "source": "arXiv",
+      "summary": "The model squeezes its interaction history into a fixed 34 MB, so latency and memory use stay flat even after hours of running, according to AI² Robotics. The technical report is gone, though: arXiv removed it because the submitter didn't have the right to agree to the license.",
+      "source": "AI² Robotics",
       "date": "28 Dec 2026",
-      "url": "https://arxiv.org/abs/2612.45040",
+      "url": "https://alphabrain2.ai2robotics.com/",
       "art": "yellow",
       "artTitle": "Memory that stays small"
     },
