@@ -61,7 +61,7 @@
       "iso": "2026-12-30",
       "chip": "Foundation Models",
       "title": "Ora reasons and acts in one token stream – and its weights are open",
-      "summary": "The 9B model from UC Berkeley, Carnegie Mellon and Amazon FAR scored 53.5% in 32 seconds on a real-world two-arm benchmark, the fastest of 19 systems, according to the authors. GPT-6.2 Astra scored 97.3% but took 5.6 minutes.",
+      "summary": "The 9B model from UC Berkeley, Carnegie Mellon and Amazon FAR scored 53.5% in 32 seconds on a real-world two-arm benchmark, the fastest of 19 systems, according to the authors. GPT-6.2 Astra Codex scored 97.3% but took 5.6 minutes.",
       "source": "arXiv",
       "date": "30 Dec 2026",
       "url": "https://arxiv.org/abs/2612.49210",
