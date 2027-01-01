@@ -4,6 +4,28 @@
   "items": [
     {
       "iso": "2026-12-31",
+      "chip": "Benchmarks",
+      "title": "Robometrics gives the best AI-run humanoid 54%",
+      "summary": "The 150-task simulated exam tests a Unitree G1 on everything from communication to fine motor skills. GPT-6.3 Astra, paired with an agent harness, scored 54.0% in real time and 80.7% when the simulator paused while it thought, according to the authors. Motor skills were the weak spot.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.50307",
+      "art": "yellow",
+      "artTitle": "54% on the exam"
+    },
+    {
+      "iso": "2026-12-31",
+      "chip": "Safety",
+      "title": "SafeRuna tests whether humanoids can dodge people mid-move",
+      "summary": "Two control methods were put on a simulated Unitree G1 while people and objects cut into its path. Neither got through even half of its episodes without a collision or fall – success ran from 31.8% to 47.6%, according to the authors.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.50642",
+      "art": "dark",
+      "artTitle": "Mind the human"
+    },
+    {
+      "iso": "2026-12-31",
       "chip": "Whole-Body Control",
       "title": "StickRUA has an AI agent draw stick figures for a humanoid to follow",
       "summary": "The agent plots paths for the head, pelvis, wrists and ankles, and a 50 Hz policy turns them into motion. AGIBOT's X2 completed 83.1% of real-world trials, according to the authors, who include AGIBOT researchers. Multi-part tasks were harder, at 70%.",
@@ -23,6 +45,17 @@
       "url": "https://arxiv.org/abs/2612.49972",
       "art": "dark",
       "artTitle": "Ten obstacles, five clips"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "Reinforcement Learning",
+      "title": "Vesoma's humanoid teaches itself ball-in-cup in under a day",
+      "summary": "No human demonstrations, just a simple sensor-based reward: the robot reached 100 catches out of 100 in under 24 hours of real-world practice, according to Vesoma. Adding a planner cut that to under 10. The Munich startup calls its methods experimental.",
+      "source": "Vesoma",
+      "date": "30 Dec 2026",
+      "url": "https://vesoma.com/news/a-glimpse-into-vesomas-lab-of-self-learning-humanoids",
+      "art": "green",
+      "artTitle": "100 out of 100"
     },
     {
       "iso": "2026-12-30",
