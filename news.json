@@ -3,6 +3,39 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2026-12-31",
+      "chip": "Whole-Body Control",
+      "title": "StickRUA has an AI agent draw stick figures for a humanoid to follow",
+      "summary": "The agent plots paths for the head, pelvis, wrists and ankles, and a 50 Hz policy turns them into motion. AGIBOT's X2 completed 83.1% of real-world trials, according to the authors, who include AGIBOT researchers. Multi-part tasks were harder, at 70%.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.50021",
+      "image": "https://arxiv.org/html/2612.50021v1/teaser.png",
+      "credit": "Image: Liang Qin et al. / arXiv, CC BY 4.0"
+    },
+    {
+      "iso": "2026-12-31",
+      "chip": "Simulation",
+      "title": "Five human motion clips get a simulated G1 through ten obstacles",
+      "summary": "DOTS, from LG Electronics and KAIST, cleared 91.57% of runs on unseen ten-obstacle courses, while three baselines barely finished any, according to the authors. It hasn't been tested on a real robot.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.49972",
+      "art": "dark",
+      "artTitle": "Ten obstacles, five clips"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "Foundation Models",
+      "title": "Ora reasons and acts in one token stream – and its weights are open",
+      "summary": "The 9B model from UC Berkeley, Carnegie Mellon and Amazon FAR scored 53.5% in 32 seconds on a real-world two-arm benchmark, the fastest of 19 systems, according to the authors. GPT-6.2 Astra scored 97.3% but took 5.6 minutes.",
+      "source": "arXiv",
+      "date": "30 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.49210",
+      "image": "https://arxiv.org/html/2612.49210v1/figs/teaser/teaser_mosaic.jpg",
+      "credit": "Image: Haoru Xue et al. / arXiv, CC BY 4.0"
+    },
+    {
       "iso": "2026-12-30",
       "chip": "Foundation Models",
       "title": "Xiaomi's new robot model folds 3,294 boxes in 20 hours",
