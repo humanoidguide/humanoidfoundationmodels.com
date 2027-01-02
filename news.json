@@ -93,7 +93,7 @@
     {
       "iso": "2026-12-30",
       "chip": "Reinforcement Learning",
-      "title": "Vesoma's humanoid teaches itself ball-in-cup in under a day",
+      "title": "Vesoma's AI gets a humanoid to teach itself ball-in-cup in under a day",
       "summary": "No human demonstrations, just a simple sensor-based reward: the robot reached 100 catches out of 100 in under 24 hours of real-world practice, according to Vesoma. Adding a planner cut that to under 10. The Munich startup calls its methods experimental.",
       "source": "Vesoma",
       "date": "30 Dec 2026",
