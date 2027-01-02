@@ -3,6 +3,17 @@
   "topic": "humanoid foundation models: world models, VLAs, robot brains, embodied AI research, model releases, training data, simulation, compute",
   "items": [
     {
+      "iso": "2027-01-01",
+      "chip": "Imitation Learning",
+      "title": "Galbot's ET1 watches a breakdancer, then copies the moves",
+      "summary": "A company video shows the humanoid repeating a dancer's footwork and a one-handed handstand, with no motion capture or prerecorded motion video needed, according to Galbot. The model behind it was reportedly trained on 100,000 hours of human movement data.",
+      "source": "humanoid.guide",
+      "date": "1 Jan 2027",
+      "url": "https://humanoid.guide/galbot-et1-humanoid-copies-breakdance-moves-after-watching/?utm_source=microsite&utm_medium=referral&utm_campaign=fo2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2027/01/galbot-et1-humanoid-copies-breakdance-moves-after-watching.jpg",
+      "credit": "Image © Galbot"
+    },
+    {
       "iso": "2026-12-31",
       "chip": "Benchmarks",
       "title": "Robometrics gives the best AI-run humanoid 54%",
