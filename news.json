@@ -15,6 +15,28 @@
     },
     {
       "iso": "2026-12-31",
+      "chip": "Simulation",
+      "title": "AI agents rewrite a physics simulator, and LLMs beat robot models inside it",
+      "summary": "Agent swarms spent nearly 10,000 agent hours evolving simulator code to predict the next frame of real robot videos. On 20 simulated humanoid tasks, the best frontier LLM succeeded 30% of the time without simulator access and 60% with it, against 7% for the better of two robot foundation models, according to the authors.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.51061",
+      "image": "https://arxiv.org/html/2612.51061v1/fig_12.png",
+      "credit": "Image: Lunjun Zhang and Jimmy Ba / arXiv, CC BY 4.0"
+    },
+    {
+      "iso": "2026-12-31",
+      "chip": "Benchmarks",
+      "title": "Self-improving robot agents often get worse along the way",
+      "summary": "Physical RSI Gym puts seven self-improvement methods through three robotic benchmarks. Two-thirds of the multi-update runs lost performance at some point, and forgetting was about 2.6 times as common as overfitting, according to the authors.",
+      "source": "arXiv",
+      "date": "31 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.50975",
+      "art": "green",
+      "artTitle": "Two steps back"
+    },
+    {
+      "iso": "2026-12-31",
       "chip": "Benchmarks",
       "title": "Robometrics gives the best AI-run humanoid 54%",
       "summary": "The 150-task simulated exam tests a Unitree G1 on everything from communication to fine motor skills. GPT-6.3 Astra, paired with an agent harness, scored 54.0% in real time and 80.7% when the simulator paused while it thought, according to the authors. Motor skills were the weak spot.",
@@ -56,6 +78,17 @@
       "url": "https://arxiv.org/abs/2612.49972",
       "art": "dark",
       "artTitle": "Ten obstacles, five clips"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "Foundation Models",
+      "title": "OpenLAM learns robot actions from 21,968 hours of unlabeled video",
+      "summary": "The open models, from 1B to 14B parameters, work out actions from what changes between two frames of human, robot and simulated footage. Using those actions as extra supervision improved a VLA policy on physical robots, according to the authors, who call their dexterous-hand results early.",
+      "source": "arXiv",
+      "date": "30 Dec 2026",
+      "url": "https://arxiv.org/abs/2612.49308",
+      "art": "dark",
+      "artTitle": "No labels needed"
     },
     {
       "iso": "2026-12-30",
